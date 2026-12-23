@@ -44,6 +44,7 @@ An end-to-end ETL pipeline built using Python, Pandas, and PostgreSQL to process
 ### 📫 Connect With Me
 
 - GitHub: [@ziyadchougle1717-netizen](https://github.com/ziyadchougle1717-netizen)
+- - LinkedIn: [Connect with me](https://www.linkedin.com/in/ziyad-chougle-313265217/)
 
 ---
 
