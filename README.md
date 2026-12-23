@@ -20,20 +20,27 @@ I'm a student interested in Artificial Intelligence, Machine Learning, and Data 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
-### 🚀 Featured Project
+## 🚀 Featured Project
 
-**Amazon Books Data Pipeline**
+### 📚 Amazon Books Data Pipeline
 
-An end-to-end ETL project using Python, Pandas, and PostgreSQL to process and analyze 550 Amazon bestselling book records.
+An end-to-end ETL pipeline built using Python, Pandas, and PostgreSQL to process and analyze 550 Amazon bestselling book records (2009–2019).
 
-- Automated ETL workflow
-- Data cleaning and validation
-- 15 SQL analysis queries
+**Key Features**
+- Automated ETL workflow (Extract, Transform, Load)
+- Data cleaning and quality validation
+- PostgreSQL database integration
+- 15 SQL analytical queries
 - 7 automated tests using Pytest
-- Interactive Power BI dashboard
+- Interactive Power BI dashboard with two report pages
 
-[View Project Repository](https://github.com/ziyadchougle1717-netizen/amazon-books-data-pipeline)
+**Tech Used:** Python | Pandas | PostgreSQL | SQL | Pytest | Power BI
 
+🔗 **[View GitHub Repository](https://github.com/ziyadchougle1717-netizen/amazon-books-data-pipeline)**
+
+📊 **[View Books Overview Dashboard](https://github.com/ziyadchougle1717-netizen/amazon-books-data-pipeline/blob/main/screenshots/books-overview.png)**
+
+📈 **[View Ratings & Price Analysis](https://github.com/ziyadchougle1717-netizen/amazon-books-data-pipeline/blob/main/screenshots/ratings-price-analysis.png)**
 ### 📫 Connect With Me
 
 - GitHub: [@ziyadchougle1717-netizen](https://github.com/ziyadchougle1717-netizen)
