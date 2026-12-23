@@ -9,17 +9,16 @@ I'm a student interested in Artificial Intelligence, Machine Learning, and Data 
 - 💻 Interested in building real-world applications.
 - 🎯 Focused on continuous learning and hands-on development.
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-**Languages:** Python, SQL
-
-**Libraries:** Pandas
-
-**Databases:** PostgreSQL
-
-**Tools:** Git, GitHub, VS Code, Power BI
-
-**Testing:** Pytest
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 ### 🚀 Featured Project
 
