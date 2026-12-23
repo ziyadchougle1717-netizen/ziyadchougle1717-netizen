@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hey, I'm Ziyad Chougle 👋
 
-<!--
-**ziyadchougle1717-netizen/ziyadchougle1717-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI/ML Student | Aspiring Data Engineer
 
-Here are some ideas to get you started:
+I'm a student interested in Artificial Intelligence, Machine Learning, and Data Engineering. I enjoy building practical projects, exploring new technologies, and improving my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on Python and Data Engineering projects.
+- 🌱 Learning AI/ML, SQL, and data engineering concepts.
+- 💻 Interested in building real-world applications.
+- 🎯 Focused on continuous learning and hands-on development.
+
+### 🛠️ Tech Stack
+
+**Languages:** Python, SQL
+
+**Libraries:** Pandas
+
+**Databases:** PostgreSQL
+
+**Tools:** Git, GitHub, VS Code, Power BI
+
+**Testing:** Pytest
+
+### 🚀 Featured Project
+
+**Amazon Books Data Pipeline**
+
+An end-to-end ETL project using Python, Pandas, and PostgreSQL to process and analyze 550 Amazon bestselling book records.
+
+- Automated ETL workflow
+- Data cleaning and validation
+- 15 SQL analysis queries
+- 7 automated tests using Pytest
+- Interactive Power BI dashboard
+
+[View Project Repository](https://github.com/ziyadchougle1717-netizen/amazon-books-data-pipeline)
+
+### 📫 Connect With Me
+
+- GitHub: [@ziyadchougle1717-netizen](https://github.com/ziyadchougle1717-netizen)
+
+---
+
+*Always learning. Always building.*
